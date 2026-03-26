@@ -1,0 +1,32 @@
+{
+  "name": "solidity-contract-audit",
+  "version": "1.0.0",
+  "description": "MCP server for static security analysis of Solidity smart contracts. Checks reentrancy, access control, tx.origin, and more. Fully offline — no API key needed.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "solidity-contract-audit": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": [
+    "mcp",
+    "solidity",
+    "smart-contract",
+    "security",
+    "audit"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.2",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
