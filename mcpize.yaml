@@ -1,0 +1,6 @@
+name: solidity-contract-audit
+description: "Static security analysis of Solidity smart contracts. Checks reentrancy, access control, tx.origin, unchecked returns, delegatecall, integer safety, gas optimizations, and more. Fully offline — no API key needed."
+runtime: typescript
+entry: dist/index.js
+build:
+  command: npm run build
